@@ -1,8 +1,8 @@
 # Tic Tac Toe --- Minimax AI
 
 **Course:** Analysis of Algorithms --- Spring 2026\
-**Student:** Zeineddin Meghari\
-**SAP ID:** 71651\
+**Student:** Zeineddin Meghari,ayham abo daqqa,mohammed salama,mohhamed abo daqqa\
+**SAP ID:** 71651,71589,71598,71595\
 **Instructor:** Mr. Muhammad Usman Sharif
 
 ## Project Overview
